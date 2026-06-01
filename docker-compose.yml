@@ -26,7 +26,7 @@ services:
 
   nginx:
     image: nginx:latest
-    container-name: nginx-container
+    container-name: nginx_container
     restart: always
     ports:
       - "80:80"
